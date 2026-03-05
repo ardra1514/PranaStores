@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Praana Stores | Premium Grocery & General Store in Kozhikode, Kerala</title>
+  <meta name="description" content="Praana Stores - Your trusted neighborhood grocery and general store in Govindapuram, Kozhikode, Kerala. Fresh produce, daily essentials, snacks, beverages & household items. Home delivery available. Call 080897 53776." />
+  <meta name="keywords" content="grocery store Kozhikode, general store Govindapuram, supermarket Kerala, fresh produce Kozhikode, home delivery grocery Kerala, Praana Stores, daily essentials Kozhikode" />
+  <meta name="author" content="Praana Stores" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://praanastores.in" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Praana Stores | Premium Grocery & General Store in Kozhikode" />
+  <meta property="og:description" content="Fresh groceries, daily essentials, snacks and home delivery in Govindapuram, Kozhikode, Kerala. Call 080897 53776." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1758184449358-ac6f5dcd8e04?w=1200&q=80" />
+  <meta property="og:url" content="https://praanastores.in" />
+
+  <!-- Local Business Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GroceryStore",
+    "name": "Praana Stores",
+    "description": "Premium grocery and general store in Govindapuram, Kozhikode, Kerala.",
+    "telephone": "+918089753776",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Govindapuram",
+      "addressLocality": "Kozhikode",
+      "addressRegion": "Kerala",
+      "postalCode": "673016",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": "11.2588", "longitude": "75.7804" },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "07:00", "closes": "22:00"
+    }],
+    "priceRange": "₹"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#047857',
+            'primary-dark': '#065f46',
+            'primary-light': '#d1fae5',
+            beige: '#FDFBF7',
+            'beige-dark': '#F5F0E8',
+            gold: '#F59E0B',
+            dark: '#1E293B',
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-12px)' },
+            },
+          },
+          animation: { float: 'float 4s ease-in-out infinite' }
+        }
+      }
+    }
+  </script>
+
+  <!-- ============================================================
+       EMBEDDED CSS
+  ============================================================ -->
+  <style>
+    * { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background-color: #FDFBF7; color: #1E293B; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Outfit', sans-serif; }
+
+    /* --- Scroll Reveal Animations --- */
+    .reveal       { opacity: 0; transform: translateY(32px);   transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal-left  { opacity: 0; transform: translateX(-40px);  transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal-right { opacity: 0; transform: translateX(40px);   transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible, .reveal-left.visible, .reveal-right.visible {
+      opacity: 1; transform: translate(0, 0);
+    }
+
+    /* --- Stagger Delays --- */
+    .stagger-1 { transition-delay: 0.1s; }
+    .stagger-2 { transition-delay: 0.2s; }
+    .stagger-3 { transition-delay: 0.3s; }
+    .stagger-4 { transition-delay: 0.4s; }
+    .stagger-5 { transition-delay: 0.5s; }
+    .stagger-6 { transition-delay: 0.6s; }
+
+    /* --- Glassmorphism Navbar --- */
+    .glass-nav {
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(253, 251, 247, 0.88);
+      border-bottom: 1px solid rgba(4, 120, 87, 0.1);
+      transition: all 0.3s ease;
+    }
+    .glass-nav.scrolled { box-shadow: 0 4px 32px rgba(4, 120, 87, 0.08); }
+
+    /* --- Gradient Buttons --- */
+    .btn-primary {
+      background: linear-gradient(135deg, #047857 0%, #059669 100%);
+      color: white; padding: 14px 28px; border-radius: 50px;
+      font-weight: 600; font-size: 0.95rem; transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(4,120,87,0.3);
+      display: inline-flex; align-items: center; gap: 8px;
+      text-decoration: none; border: none; cursor: pointer;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(4,120,87,0.4);
+      background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+    }
+    .btn-outline {
+      background: transparent; color: #047857; padding: 13px 28px;
+      border-radius: 50px; font-weight: 600; font-size: 0.95rem;
+      transition: all 0.3s ease; border: 2px solid #047857;
+      display: inline-flex; align-items: center; gap: 8px;
+      text-decoration: none; cursor: pointer;
+    }
+    .btn-outline:hover {
+      background: #047857; color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(4,120,87,0.3);
+    }
+
+    /* --- Product Category Cards --- */
+    .category-card {
+      background: white; border-radius: 20px; padding: 28px;
+      border: 1px solid rgba(4,120,87,0.08);
+      transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+      cursor: pointer; box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    }
+    .category-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 48px rgba(4,120,87,0.15);
+      border-color: rgba(4,120,87,0.2);
+    }
+    .category-card:hover .cat-icon { transform: scale(1.12) rotate(-5deg); }
+    .cat-icon {
+      transition: transform 0.3s ease; display: inline-flex;
+      width: 56px; height: 56px; border-radius: 16px;
+      align-items: center; justify-content: center;
+    }
+
+    /* --- Review Cards --- */
+    .review-card {
+      background: white; border-radius: 20px; padding: 28px;
+      border: 1px solid rgba(4,120,87,0.08);
+      box-shadow: 0 2px 16px rgba(0,0,0,0.05); transition: all 0.3s ease;
+    }
+    .review-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(4,120,87,0.12); }
+
+    /* --- Section Badge --- */
+    .section-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #d1fae5; color: #047857;
+      padding: 6px 16px; border-radius: 50px;
+      font-size: 0.8rem; font-weight: 600;
+      letter-spacing: 0.05em; text-transform: uppercase;
+    }
+
+    /* --- Hero Image Floating Animation --- */
+    .hero-img-float { animation: float 4s ease-in-out infinite; }
+
+    /* --- Hamburger Lines --- */
+    .hamburger-line { transition: all 0.3s ease; }
+
+    /* --- Mobile Menu Slide --- */
+    #mobile-menu {
+      transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1), opacity 0.3s ease;
+      max-height: 0; opacity: 0; overflow: hidden;
+    }
+    #mobile-menu.open { max-height: 400px; opacity: 1; }
+
+    /* --- WhatsApp Pulse Ring --- */
+    .whatsapp-pulse { position: relative; }
+    .whatsapp-pulse::before {
+      content: ''; position: absolute; inset: -4px;
+      border-radius: 50px; background: rgba(4,120,87,0.3);
+      animation: pulse-ring 2s ease-out infinite;
+    }
+    @keyframes pulse-ring {
+      0%   { transform: scale(1);   opacity: 0.7; }
+      100% { transform: scale(1.2); opacity: 0;   }
+    }
+
+    /* --- Delivery Card (Green Gradient) --- */
+    .delivery-card {
+      background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+      border-radius: 28px;
+      box-shadow: 0 20px 60px rgba(4,120,87,0.35);
+    }
+
+    /* --- Contact Form Inputs --- */
+    .form-input {
+      width: 100%; background: white;
+      border: 1.5px solid rgba(4,120,87,0.15); border-radius: 12px;
+      padding: 14px 18px; font-family: 'Inter', sans-serif;
+      font-size: 0.95rem; color: #1E293B; transition: all 0.3s ease; outline: none;
+    }
+    .form-input:focus { border-color: #047857; box-shadow: 0 0 0 4px rgba(4,120,87,0.1); }
+    .form-input::placeholder { color: #94a3b8; }
+
+    /* --- Contact Card Wrapper --- */
+    .contact-card { background: white; border-radius: 24px; box-shadow: 0 16px 48px rgba(0,0,0,0.12); }
+
+    /* --- Hero Text Gradient --- */
+    .text-gradient {
+      background: linear-gradient(135deg, #047857, #059669, #10b981);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    /* --- Custom Scrollbar --- */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #FDFBF7; }
+    ::-webkit-scrollbar-thumb { background: #047857; border-radius: 10px; }
+  </style>
+</head>
+
+<body class="antialiased">
+
+<!-- ================================================
+     NAVBAR
+================================================ -->
+<nav id="navbar" class="glass-nav fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 md:h-20">
+
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 bg-primary rounded-xl flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </div>
+        <span class="font-heading font-bold text-xl text-dark">Praana <span class="text-primary">Stores</span></span>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#about"      class="text-slate-600 hover:text-primary font-medium text-sm transition-colors relative group">About      <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span></a>
+        <a href="#categories" class="text-slate-600 hover:text-primary font-medium text-sm transition-colors relative group">Products   <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span></a>
+        <a href="#delivery"   class="text-slate-600 hover:text-primary font-medium text-sm transition-colors relative group">Delivery   <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span></a>
+        <a href="#reviews"    class="text-slate-600 hover:text-primary font-medium text-sm transition-colors relative group">Reviews    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span></a>
+        <a href="#contact"    class="text-slate-600 hover:text-primary font-medium text-sm transition-colors relative group">Contact    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span></a>
+      </div>
+
+      <!-- CTA + Hamburger -->
+      <div class="flex items-center gap-3">
+        <a href="tel:08089753776" class="hidden md:flex btn-primary text-sm py-2.5 px-5">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 rounded-lg hover:bg-primary-light transition-colors" aria-label="Toggle menu" aria-expanded="false">
+          <span id="line1" class="hamburger-line w-6 h-0.5 bg-dark rounded-full"></span>
+          <span id="line2" class="hamburger-line w-6 h-0.5 bg-dark rounded-full"></span>
+          <span id="line3" class="hamburger-line w-6 h-0.5 bg-dark rounded-full"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu">
+      <div class="py-4 pb-6 space-y-1 border-t border-slate-100">
+        <a href="#about"      class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-primary-light hover:text-primary font-medium transition-all">About</a>
+        <a href="#categories" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-primary-light hover:text-primary font-medium transition-all">Products</a>
+        <a href="#delivery"   class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-primary-light hover:text-primary font-medium transition-all">Delivery</a>
+        <a href="#reviews"    class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-primary-light hover:text-primary font-medium transition-all">Reviews</a>
+        <a href="#contact"    class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-primary-light hover:text-primary font-medium transition-all">Contact</a>
+        <div class="pt-2 px-2">
+          <a href="tel:08089753776" class="btn-primary w-full justify-center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call for Delivery
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ================================================
+     HERO SECTION
+================================================ -->
+<section id="home" class="min-h-screen bg-beige relative overflow-hidden flex items-center pt-20">
+  <div class="absolute top-20 right-0 w-96 h-96 bg-primary-light rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+  <div class="absolute bottom-10 left-0 w-72 h-72 bg-green-50 rounded-full blur-3xl opacity-60 pointer-events-none"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16 md:py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+
+      <!-- Text -->
+      <div class="relative z-10">
+        <div class="reveal mb-5">
+          <span class="section-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+            Govindapuram, Kozhikode
+          </span>
+        </div>
+        <h1 class="font-heading font-bold text-dark leading-tight mb-6 reveal stagger-1" style="font-size: clamp(2.4rem, 5vw, 4rem);">
+          Freshness &amp; Quality<br/>
+          <span class="text-gradient">Delivered to Your</span><br/>
+          Doorstep.
+        </h1>
+        <p class="text-slate-500 text-base md:text-lg leading-relaxed mb-8 max-w-lg reveal stagger-2">
+          Your trusted neighborhood store in Kozhikode. Premium groceries, organic fresh produce, daily essentials, snacks, and household items — all in one place.
+        </p>
+        <div class="flex flex-wrap gap-4 reveal stagger-3">
+          <a href="#categories" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            Explore Products
+          </a>
+          <a href="tel:08089753776" class="btn-outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call for Delivery
+          </a>
+        </div>
+        <!-- Stats -->
+        <div class="flex flex-wrap gap-6 mt-12 reveal stagger-4">
+          <div><div class="font-heading font-bold text-2xl text-primary">5+</div><div class="text-slate-500 text-xs">Years Serving</div></div>
+          <div class="w-px bg-slate-200"></div>
+          <div><div class="font-heading font-bold text-2xl text-primary">2000+</div><div class="text-slate-500 text-xs">Happy Customers</div></div>
+          <div class="w-px bg-slate-200"></div>
+          <div><div class="font-heading font-bold text-2xl text-primary">500+</div><div class="text-slate-500 text-xs">Products</div></div>
+          <div class="w-px bg-slate-200"></div>
+          <div><div class="font-heading font-bold text-2xl text-primary">Fast</div><div class="text-slate-500 text-xs">Home Delivery</div></div>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="relative reveal-right stagger-2 flex justify-center lg:justify-end">
+        <div class="relative hero-img-float">
+          <div class="w-full max-w-md lg:max-w-lg rounded-3xl overflow-hidden" style="box-shadow: 0 40px 80px rgba(4,120,87,0.2);">
+            <img src="https://images.unsplash.com/photo-1758184449358-ac6f5dcd8e04?crop=entropy&cs=srgb&fm=jpg&q=85&w=700"
+                 alt="Fresh fruits and vegetables at Praana Stores"
+                 class="w-full h-72 sm:h-96 object-cover" loading="eager" />
+          </div>
+          <!-- Floating Badge: Free Delivery -->
+          <div class="absolute -bottom-5 -left-5 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3 border border-slate-50">
+            <div class="w-10 h-10 bg-primary-light rounded-xl flex items-center justify-center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12H3a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h2"/><path d="M18 9a1 1 0 0 0-1-1h-3L10 5H6a1 1 0 0 0-1 1v11"/><path d="M7 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M17 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M18 9h2l2 8h-2"/></svg>
+            </div>
+            <div><div class="font-heading font-bold text-sm text-dark">Free Delivery</div><div class="text-xs text-slate-400">Nearby Areas</div></div>
+          </div>
+          <!-- Floating Badge: Rating -->
+          <div class="absolute -top-4 -right-4 bg-white rounded-2xl shadow-xl p-3.5 flex items-center gap-2 border border-slate-50">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <div><div class="font-heading font-bold text-sm text-dark">4.9 Rating</div><div class="text-xs text-slate-400">200+ reviews</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     ABOUT SECTION
+================================================ -->
+<section id="about" class="py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <!-- Image -->
+      <div class="relative reveal-left">
+        <div class="rounded-3xl overflow-hidden shadow-xl" style="box-shadow: 0 24px 64px rgba(4,120,87,0.15);">
+          <img src="https://images.unsplash.com/photo-1552825896-8059df63a1fb?crop=entropy&cs=srgb&fm=jpg&q=85&w=700"
+               alt="Praana Stores grocery shop" class="w-full h-80 md:h-96 object-cover" loading="lazy" />
+        </div>
+        <div class="absolute -bottom-6 -right-6 w-28 h-28 bg-primary-light rounded-2xl -z-10"></div>
+        <div class="absolute -top-6 -left-6 w-20 h-20 bg-beige-dark rounded-2xl -z-10 border-2 border-beige"></div>
+      </div>
+      <!-- Text -->
+      <div class="reveal-right">
+        <span class="section-badge mb-5 inline-flex"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg> Our Story</span>
+        <h2 class="font-heading font-bold text-dark mb-5" style="font-size: clamp(1.8rem, 3vw, 2.8rem); line-height: 1.2;">
+          Your Trusted Neighborhood<br/>Store in <span class="text-primary">Kozhikode</span>
+        </h2>
+        <p class="text-slate-500 text-base leading-relaxed mb-5">
+          Praana Stores has been proudly serving the residents of Govindapuram and the greater Kozhikode community for years. We are a full-service grocery and general store committed to bringing you the freshest produce and everyday essentials at the best prices.
+        </p>
+        <p class="text-slate-500 text-base leading-relaxed mb-8">
+          From crisp fresh vegetables and seasonal fruits to packaged groceries, daily essentials, household products, snacks, and beverages — we stock everything your home needs.
+        </p>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-beige rounded-2xl p-5 border border-beige-dark">
+            <div class="w-10 h-10 bg-primary-light rounded-xl flex items-center justify-center mb-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3 class="font-heading font-semibold text-dark text-sm">Fresh Daily</h3>
+            <p class="text-slate-400 text-xs mt-1">Freshly stocked produce every morning</p>
+          </div>
+          <div class="bg-beige rounded-2xl p-5 border border-beige-dark">
+            <div class="w-10 h-10 bg-primary-light rounded-xl flex items-center justify-center mb-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 class="font-heading font-semibold text-dark text-sm">Community First</h3>
+            <p class="text-slate-400 text-xs mt-1">Serving Govindapuram with pride</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     PRODUCT CATEGORIES SECTION
+================================================ -->
+<section id="categories" class="py-20 md:py-28 bg-beige">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge mb-4"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg> What We Offer</span>
+      <h2 class="font-heading font-bold text-dark mt-3" style="font-size: clamp(1.8rem, 3vw, 2.8rem);">Everything Your Home Needs</h2>
+      <p class="text-slate-500 text-base md:text-lg mt-3 max-w-xl mx-auto">A wide selection of quality products across all categories — all under one roof.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-5 md:gap-6">
+
+      <div class="category-card reveal stagger-1">
+        <div class="cat-icon bg-green-50 mb-4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+        <h3 class="font-heading font-semibold text-dark text-base md:text-lg">Groceries</h3>
+        <p class="text-slate-400 text-sm mt-1.5">Rice, Dal, Flour, Oils, Spices &amp; all cooking essentials</p>
+        <div class="mt-4 text-primary text-sm font-semibold flex items-center gap-1">Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="category-card reveal stagger-2">
+        <div class="cat-icon bg-emerald-50 mb-4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+        <h3 class="font-heading font-semibold text-dark text-base md:text-lg">Fresh Produce</h3>
+        <p class="text-slate-400 text-sm mt-1.5">Seasonal vegetables, fruits and organic greens</p>
+        <div class="mt-4 text-primary text-sm font-semibold flex items-center gap-1">Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="category-card reveal stagger-3">
+        <div class="cat-icon bg-amber-50 mb-4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <h3 class="font-heading font-semibold text-dark text-base md:text-lg">Snacks</h3>
+        <p class="text-slate-400 text-sm mt-1.5">Chips, biscuits, Kerala snacks, namkeen &amp; more</p>
+        <div class="mt-4 text-primary text-sm font-semibold flex items-center gap-1">Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="category-card reveal stagger-4">
+        <div class="cat-icon bg-blue-50 mb-4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="2" x2="8" y2="8"/><line x1="16" y1="2" x2="16" y2="8"/><path d="M4 8h16l-2 12H6z"/><path d="M4 12h16"/></svg></div>
+        <h3 class="font-heading font-semibold text-dark text-base md:text-lg">Beverages</h3>
+        <p class="text-slate-400 text-sm mt-1.5">Juices, soft drinks, teas, coffees &amp; water</p>
+        <div class="mt-4 text-primary text-sm font-semibold flex items-center gap-1">Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="category-card reveal stagger-5">
+        <div class="cat-icon bg-purple-50 mb-4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3 class="font-heading font-semibold text-dark text-base md:text-lg">Household Items</h3>
+        <p class="text-slate-400 text-sm mt-1.5">Cleaning supplies, detergents &amp; home care products</p>
+        <div class="mt-4 text-primary text-sm font-semibold flex items-center gap-1">Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></div>
+      </div>
+
+      <div class="category-card reveal stagger-6">
+        <div class="cat-icon bg-rose-50 mb-4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E11D48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3 class="font-heading font-semibold text-dark text-base md:text-lg">Daily Essentials</h3>
+        <p class="text-slate-400 text-sm mt-1.5">Personal care, hygiene products &amp; medicines</p>
+        <div class="mt-4 text-primary text-sm font-semibold flex items-center gap-1">Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     DELIVERY SECTION
+================================================ -->
+<section id="delivery" class="py-20 md:py-28 bg-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="delivery-card p-8 md:p-12 lg:p-16 relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-72 h-72 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+
+      <div class="relative grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div class="reveal-left">
+          <span class="inline-flex items-center gap-2 bg-white/20 text-white/90 text-xs font-semibold px-4 py-2 rounded-full mb-5 uppercase tracking-wider">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+            Home Delivery Available
+          </span>
+          <h2 class="font-heading font-bold text-white mb-5" style="font-size: clamp(1.8rem, 3vw, 2.8rem); line-height: 1.2;">
+            We Deliver to<br/>Your Doorstep
+          </h2>
+          <p class="text-green-100 text-base md:text-lg leading-relaxed mb-8 max-w-lg">
+            Can't make it to the store? No worries! Call us and we'll deliver fresh groceries right to your home in Govindapuram and nearby areas of Kozhikode.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="tel:08089753776" class="whatsapp-pulse inline-flex items-center gap-3 bg-white text-primary font-bold px-7 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call Now: 080897 53776
+            </a>
+            <a href="https://wa.me/918089753776" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-3 bg-white/10 border border-white/30 text-white font-semibold px-7 py-4 rounded-full hover:bg-white/20 transition-all duration-300">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+        </div>
+
+        <!-- Perks -->
+        <div class="reveal-right grid grid-cols-1 gap-4">
+          <div class="flex items-start gap-4 bg-white/10 rounded-2xl p-5 border border-white/10">
+            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div><h3 class="font-heading font-semibold text-white text-base">Quick Delivery</h3><p class="text-green-200 text-sm mt-1">Fast delivery within Govindapuram and nearby areas</p></div>
+          </div>
+          <div class="flex items-start gap-4 bg-white/10 rounded-2xl p-5 border border-white/10">
+            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div><h3 class="font-heading font-semibold text-white text-base">Fresh Guarantee</h3><p class="text-green-200 text-sm mt-1">Only the freshest products delivered to your home</p></div>
+          </div>
+          <div class="flex items-start gap-4 bg-white/10 rounded-2xl p-5 border border-white/10">
+            <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div><h3 class="font-heading font-semibold text-white text-base">Safe &amp; Reliable</h3><p class="text-green-200 text-sm mt-1">Trusted by thousands of families in Kozhikode</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     REVIEWS SECTION
+================================================ -->
+<section id="reviews" class="py-20 md:py-28 bg-beige">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 reveal">
+      <span class="section-badge mb-4"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg> What People Say</span>
+      <h2 class="font-heading font-bold text-dark mt-3" style="font-size: clamp(1.8rem, 3vw, 2.8rem);">Loved by Kozhikode Families</h2>
+      <p class="text-slate-500 text-base md:text-lg mt-3 max-w-xl mx-auto">Real reviews from real customers in Govindapuram and Kozhikode.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Review 1 -->
+      <div class="review-card reveal stagger-1">
+        <div class="flex items-center gap-1 mb-3">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="text-slate-600 text-sm leading-relaxed mb-5 italic">"Praana Stores has been my go-to shop for years! The vegetables are always fresh and prices are very reasonable. The staff is so friendly. Highly recommended!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-bold text-sm">A</div>
+          <div><div class="font-heading font-semibold text-dark text-sm">Aisha Nair</div><div class="text-slate-400 text-xs">Govindapuram, Kozhikode</div></div>
+        </div>
+      </div>
+      <!-- Review 2 -->
+      <div class="review-card reveal stagger-2">
+        <div class="flex items-center gap-1 mb-3">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="text-slate-600 text-sm leading-relaxed mb-5 italic">"The home delivery service is amazing! I just call them and everything is at my door. Fresh groceries, household items — all in one order. Best store in Kozhikode!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center text-white font-bold text-sm">R</div>
+          <div><div class="font-heading font-semibold text-dark text-sm">Rajan Krishnan</div><div class="text-slate-400 text-xs">West Hill, Kozhikode</div></div>
+        </div>
+      </div>
+      <!-- Review 3 -->
+      <div class="review-card reveal stagger-3">
+        <div class="flex items-center gap-1 mb-3">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="text-slate-600 text-sm leading-relaxed mb-5 italic">"Excellent selection and very competitive prices. The spices and rice varieties are of top quality — you can feel the freshness. Praana Stores is a treasure for our community!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-purple-500 flex items-center justify-center text-white font-bold text-sm">F</div>
+          <div><div class="font-heading font-semibold text-dark text-sm">Fathima Beevi</div><div class="text-slate-400 text-xs">Govindapuram, Kozhikode</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust Stats -->
+    <div class="flex flex-wrap justify-center gap-8 mt-14 reveal">
+      <div class="text-center"><div class="font-heading font-bold text-3xl text-primary">4.9/5</div><div class="text-slate-400 text-xs mt-1">Average Rating</div></div>
+      <div class="w-px bg-slate-200 self-stretch hidden sm:block"></div>
+      <div class="text-center"><div class="font-heading font-bold text-3xl text-primary">200+</div><div class="text-slate-400 text-xs mt-1">Happy Reviews</div></div>
+      <div class="w-px bg-slate-200 self-stretch hidden sm:block"></div>
+      <div class="text-center"><div class="font-heading font-bold text-3xl text-primary">5+</div><div class="text-slate-400 text-xs mt-1">Years Trusted</div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     LOCATION SECTION
+================================================ -->
+<section id="location" class="py-20 md:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <span class="section-badge mb-4"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg> Find Us</span>
+      <h2 class="font-heading font-bold text-dark mt-3" style="font-size: clamp(1.8rem, 3vw, 2.8rem);">Visit Our Store</h2>
+      <p class="text-slate-500 text-base md:text-lg mt-3 max-w-xl mx-auto">Located in the heart of Govindapuram, Kozhikode. Easy to find, easier to love.</p>
+    </div>
+    <div class="relative rounded-3xl overflow-hidden shadow-xl reveal" style="box-shadow: 0 20px 64px rgba(4,120,87,0.12);">
+      <iframe
+        src="https://maps.google.com/maps?q=Govindapuram,Kozhikode,Kerala+673016,India&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        width="100%" height="480" style="border:0; display:block;"
+        allowfullscreen="" loading="lazy"
+        title="Praana Stores Location - Govindapuram, Kozhikode">
+      </iframe>
+      <!-- Floating Card -->
+      <div class="absolute bottom-6 left-6 right-6 md:right-auto contact-card p-6 md:max-w-xs">
+        <div class="flex items-start gap-3 mb-4">
+          <div class="w-10 h-10 bg-primary-light rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-dark text-sm">Praana Stores</h3>
+            <p class="text-slate-500 text-xs mt-1 leading-relaxed">Govindapuram, Kozhikode,<br/>Kerala 673016</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 pt-3 border-t border-slate-100">
+          <div class="w-8 h-8 bg-green-50 rounded-lg flex items-center justify-center">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <a href="tel:08089753776" class="text-primary font-semibold text-sm">080897 53776</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     CONTACT SECTION
+================================================ -->
+<section id="contact" class="py-20 md:py-28 bg-beige">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+
+      <div class="reveal-left">
+        <span class="section-badge mb-5 inline-flex"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg> Get In Touch</span>
+        <h2 class="font-heading font-bold text-dark mb-5" style="font-size: clamp(1.8rem, 3vw, 2.8rem); line-height: 1.2;">
+          We're Here to<br/><span class="text-primary">Help You</span>
+        </h2>
+        <p class="text-slate-500 text-base leading-relaxed mb-8">Have a question? Need to place a bulk order or arrange delivery? Reach out — we'd love to hear from you.</p>
+        <div class="space-y-5">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-primary-light rounded-xl flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div><h3 class="font-heading font-semibold text-dark text-sm mb-1">Store Address</h3><p class="text-slate-500 text-sm">Govindapuram, Kozhikode, Kerala 673016</p></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-primary-light rounded-xl flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div><h3 class="font-heading font-semibold text-dark text-sm mb-1">Phone / WhatsApp</h3><a href="tel:08089753776" class="text-primary font-semibold text-sm">080897 53776</a></div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-primary-light rounded-xl flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div><h3 class="font-heading font-semibold text-dark text-sm mb-1">Store Hours</h3><p class="text-slate-500 text-sm">Monday – Sunday: 7:00 AM – 10:00 PM</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="reveal-right">
+        <form id="contact-form" class="contact-card p-8 md:p-10" novalidate>
+          <h3 class="font-heading font-bold text-dark text-xl mb-6">Send Us a Message</h3>
+          <div class="space-y-5">
+            <div>
+              <label for="name" class="block text-sm font-semibold text-slate-700 mb-2">Your Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Eg. Rahul Kumar" required />
+              <p id="name-error" class="hidden text-red-500 text-xs mt-1.5">Please enter your name.</p>
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-semibold text-slate-700 mb-2">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form-input" placeholder="Eg. 98765 43210" required />
+              <p id="phone-error" class="hidden text-red-500 text-xs mt-1.5">Please enter your phone number.</p>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-semibold text-slate-700 mb-2">Your Message</label>
+              <textarea id="message" name="message" rows="4" class="form-input resize-none" placeholder="Tell us how we can help you..." required></textarea>
+              <p id="message-error" class="hidden text-red-500 text-xs mt-1.5">Please enter your message.</p>
+            </div>
+            <button type="submit" class="btn-primary w-full justify-center py-4">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Message
+            </button>
+          </div>
+          <div id="form-success" class="hidden mt-4 p-4 bg-primary-light text-primary rounded-xl text-sm font-medium flex items-center gap-2">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Message sent! We'll call you back shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     FOOTER
+================================================ -->
+<footer class="bg-dark text-white py-14">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
+
+      <div>
+        <div class="flex items-center gap-2.5 mb-4">
+          <div class="w-9 h-9 bg-primary rounded-xl flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+          </div>
+          <span class="font-heading font-bold text-xl">Praana <span class="text-primary">Stores</span></span>
+        </div>
+        <p class="text-slate-400 text-sm leading-relaxed max-w-xs">Your trusted neighborhood grocery and general store in Govindapuram, Kozhikode, Kerala.</p>
+      </div>
+
+      <div>
+        <h4 class="font-heading font-semibold text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2.5">
+          <li><a href="#about"      class="text-slate-400 hover:text-primary text-sm transition-colors">About Us</a></li>
+          <li><a href="#categories" class="text-slate-400 hover:text-primary text-sm transition-colors">Our Products</a></li>
+          <li><a href="#delivery"   class="text-slate-400 hover:text-primary text-sm transition-colors">Home Delivery</a></li>
+          <li><a href="#reviews"    class="text-slate-400 hover:text-primary text-sm transition-colors">Customer Reviews</a></li>
+          <li><a href="#contact"    class="text-slate-400 hover:text-primary text-sm transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-heading font-semibold text-white mb-4">Contact Us</h4>
+        <div class="space-y-3 mb-6">
+          <div class="flex items-center gap-3">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="text-slate-400 text-sm">Govindapuram, Kozhikode, Kerala 673016</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.81-.81a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:08089753776" class="text-slate-400 hover:text-primary text-sm transition-colors">080897 53776</a>
+          </div>
+        </div>
+        <!-- Social Icons -->
+        <div class="flex items-center gap-3">
+          <a href="#" aria-label="Facebook"  class="w-9 h-9 bg-slate-700 hover:bg-primary rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="w-9 h-9 bg-slate-700 hover:bg-primary rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://wa.me/918089753776" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 bg-slate-700 hover:bg-green-500 rounded-xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pt-8 border-t border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-slate-500 text-sm">&copy; <span id="current-year">2025</span> Praana Stores. All rights reserved.</p>
+      <p class="text-slate-600 text-xs">Govindapuram, Kozhikode, Kerala 673016</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ================================================
+     JAVASCRIPT
+================================================ -->
+<script>
+  // Auto copyright year
+  document.getElementById('current-year').textContent = new Date().getFullYear();
+
+  // --- Sticky Navbar shadow on scroll ---
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // --- Hamburger Menu Toggle ---
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const line1 = document.getElementById('line1');
+  const line2 = document.getElementById('line2');
+  const line3 = document.getElementById('line3');
+  let menuOpen = false;
+
+  menuBtn.addEventListener('click', () => {
+    menuOpen = !menuOpen;
+    mobileMenu.classList.toggle('open', menuOpen);
+    menuBtn.setAttribute('aria-expanded', String(menuOpen));
+    line1.style.transform = menuOpen ? 'translateY(8px) rotate(45deg)' : '';
+    line2.style.opacity   = menuOpen ? '0' : '';
+    line3.style.transform = menuOpen ? 'translateY(-8px) rotate(-45deg)' : '';
+  });
+
+  // Close mobile menu on link click
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => {
+      menuOpen = false;
+      mobileMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      line1.style.transform = line2.style.opacity = line3.style.transform = '';
+    });
+  });
+
+  // --- Scroll Reveal (IntersectionObserver) ---
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
+
+  // --- Contact Form Validation & Submit ---
+  const form = document.getElementById('contact-form');
+  const successMsg = document.getElementById('form-success');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name    = document.getElementById('name').value.trim();
+    const phone   = document.getElementById('phone').value.trim();
+    const message = document.getElementById('message').value.trim();
+    let valid = true;
+
+    [{ id: 'name', val: name }, { id: 'phone', val: phone }, { id: 'message', val: message }]
+      .forEach(({ id, val }) => {
+        const input = document.getElementById(id);
+        const err   = document.getElementById(id + '-error');
+        if (!val) {
+          input.style.borderColor = '#ef4444';
+          err.classList.remove('hidden');
+          valid = false;
+        } else {
+          input.style.borderColor = '';
+          err.classList.add('hidden');
+        }
+      });
+
+    if (!valid) return;
+
+    successMsg.classList.remove('hidden');
+    form.reset();
+    setTimeout(() => successMsg.classList.add('hidden'), 5000);
+  });
+
+  // Clear errors on focus
+  form.querySelectorAll('input, textarea').forEach(el => {
+    el.addEventListener('focus', () => {
+      el.style.borderColor = '';
+      const err = document.getElementById(el.id + '-error');
+      if (err) err.classList.add('hidden');
+    });
+  });
+
+  // --- Smooth Scroll for anchor links ---
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
